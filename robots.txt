@@ -1,6 +1,3 @@
-# Crawlers read this file only at the root of a domain, so it needs a custom
-# domain (or a copy at the root of rblch.github.io) to take effect.
-
 # Search engines may fetch every page: Support, Privacy and Impressum carry a
 # noindex tag, which only works if they can read it. Do not disallow them here.
 User-agent: *
@@ -61,6 +58,3 @@ User-agent: netEstate Imprint Crawler
 Disallow: /support
 Disallow: /privacy
 Disallow: /impressum
-Disallow: /track-body-support/support
-Disallow: /track-body-support/privacy
-Disallow: /track-body-support/impressum
