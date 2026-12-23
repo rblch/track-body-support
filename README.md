@@ -8,3 +8,4 @@ Home, support, privacy policy and Impressum for the TrackBody app by Dacksy Labs
 - When the app or the site handles data differently, update `privacy/index.html` and its effective date first.
 - Company details must match the Impressum on dacksylabs.com.
 - The screenshot shows made-up measurements.
+- Support, Privacy and Impressum stay out of search and AI use through their `robots` tag and `robots.txt`. New pages of this kind need both.
