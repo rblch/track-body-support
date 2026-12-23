@@ -1,5 +1,10 @@
-# Track Body
+# TrackBody website
 
-Support and privacy information for the Track Body app.
+Home, support, privacy policy and Impressum for the TrackBody app by Dacksy Labs. Plain HTML and CSS: no build step, scripts, cookies, analytics or external fonts. The privacy policy says so, so keep it that way or change the policy first.
 
 [Visit the website](https://rblch.github.io/track-body-support/)
+
+- GitHub Pages serves the root of `main`, so a push publishes the site.
+- When the app or the site handles data differently, update `privacy/index.html` and its effective date first.
+- Company details must match the Impressum on dacksylabs.com.
+- The screenshot shows made-up measurements.

@@ -4,3 +4,5 @@
 body.landing{min-height:100vh;min-height:100svh;display:flex;flex-direction:column}.landing main.wrap{width:100%;flex:1}.landing-copy{max-width:660px}.landing h1{font-size:clamp(34px,5vw,44px);letter-spacing:-1.3px}.landing .lead{margin-bottom:20px}.landing .lead:last-child{margin-bottom:0}.landing .footer-inner{flex-direction:row;align-items:center}.landing .footer-links{margin-left:auto}
 
 nav,.footer-links{flex-wrap:wrap;justify-content:flex-end}.landing .footer-links{min-width:0;row-gap:6px}.landing .footer-inner>p{flex-shrink:0}
+
+.landing-grid{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:clamp(32px,7vw,88px);align-items:center}.phone{width:min(300px,78vw);overflow:hidden;border:8px solid #101c1b;border-radius:48px;background:#101c1b;box-shadow:0 26px 50px -20px rgb(25 45 44 / .45)}.phone img{display:block;width:100%;height:auto;border-radius:40px}@media(max-width:760px){.landing-grid{grid-template-columns:minmax(0,1fr)}.phone{margin-inline:auto}}
